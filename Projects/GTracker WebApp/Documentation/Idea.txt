@@ -1,0 +1,38 @@
+Build a web application to track goals and tasks,
+The ability to assign tasks to goals and subtasks to tasks as well as leave comments 
+
+It would be hierachial so each goal task and subtask would be objects.
+
+Objects
+    Goals
+        Name: *Input
+        Description: *Input
+        Comments: *input
+        Tasks: *Input
+        Display: *output 
+        (This would show goal completion percentage by using the number of tasks 
+        with the number of completed tasks)
+
+    Tasks
+        Name: *input
+        Description: *Input
+        Comments: *input
+        Subtasks: *Input
+        Display: *Output
+        (This would show task completion status or subtask completion status)
+
+    Subtasks
+        Name: *Input
+        Description: *Input
+        Comments: *input
+        Display: *Output
+        (tick box)
+
+
+
+Every object created (Goal, Task, Subtasks) will record the date and time it was created.
+
+Goals completed should move to a "completed" folder/catergory.
+
+Objects must be editable, deletable and new objects must be able to be created within the UI
+

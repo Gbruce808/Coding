@@ -1,0 +1,69 @@
+﻿Race,Circuit,Race_Country,Race_Date,Driver_Code,Driver_Forename,Driver_Surname,Driver_Nationality,Race_Position,Constructor_Name,Constructor__Nationality
+Monaco Grand Prix,Circuit de Monaco,Monaco,29/05/2022 00:00,PER,Sergio,Pérez,Mexican,1,Red Bull,Austrian
+Monaco Grand Prix,Circuit de Monaco,Monaco,23/05/2021 00:00,VER,Max,Verstappen,Dutch,1,Red Bull,Austrian
+Monaco Grand Prix,Circuit de Monaco,Monaco,26/05/2019 00:00,HAM,Lewis,Hamilton,British,1,Mercedes,German
+Monaco Grand Prix,Circuit de Monaco,Monaco,27/05/2018 00:00,RIC,Daniel,Ricciardo,Australian,1,Red Bull,Austrian
+Monaco Grand Prix,Circuit de Monaco,Monaco,28/05/2017 00:00,VET,Sebastian,Vettel,German,1,Ferrari,Italian
+Monaco Grand Prix,Circuit de Monaco,Monaco,29/05/2016 00:00,HAM,Lewis,Hamilton,British,1,Mercedes,German
+Monaco Grand Prix,Circuit de Monaco,Monaco,24/05/2015 00:00,ROS,Nico,Rosberg,German,1,Mercedes,German
+Monaco Grand Prix,Circuit de Monaco,Monaco,25/05/2014 00:00,ROS,Nico,Rosberg,German,1,Mercedes,German
+Monaco Grand Prix,Circuit de Monaco,Monaco,26/05/2013 00:00,ROS,Nico,Rosberg,German,1,Mercedes,German
+Monaco Grand Prix,Circuit de Monaco,Monaco,27/05/2012 00:00,WEB,Mark,Webber,Australian,1,Red Bull,Austrian
+Monaco Grand Prix,Circuit de Monaco,Monaco,29/05/2011 00:00,VET,Sebastian,Vettel,German,1,Red Bull,Austrian
+Monaco Grand Prix,Circuit de Monaco,Monaco,16/05/2010 00:00,WEB,Mark,Webber,Australian,1,Red Bull,Austrian
+Monaco Grand Prix,Circuit de Monaco,Monaco,24/05/2009 00:00,BUT,Jenson,Button,British,1,Brawn,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,25/05/2008 00:00,HAM,Lewis,Hamilton,British,1,McLaren,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,27/05/2007 00:00,ALO,Fernando,Alonso,Spanish,1,McLaren,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,28/05/2006 00:00,ALO,Fernando,Alonso,Spanish,1,Renault,French
+Monaco Grand Prix,Circuit de Monaco,Monaco,22/05/2005 00:00,RAI,Kimi,Raikkonen,Finnish,1,McLaren,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,23/05/2004 00:00,TRU,Jarno,Trulli,Italian,1,Renault,French
+Monaco Grand Prix,Circuit de Monaco,Monaco,01/06/2003 00:00,MON,Juan,Pablo Montoya,Colombian,1,Williams,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,26/05/2002 00:00,COU,David,Coulthard,British,1,McLaren,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,27/05/2001 00:00,MSC,Michael,Schumacher,German,1,Ferrari,Italian
+Monaco Grand Prix,Circuit de Monaco,Monaco,04/06/2000 00:00,COU,David,Coulthard,British,1,McLaren,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,16/05/1999 00:00,MSC,Michael,Schumacher,German,1,Ferrari,Italian
+Monaco Grand Prix,Circuit de Monaco,Monaco,24/05/1998 00:00,\N,Mika,Häkkinen,Finnish,1,McLaren,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,11/05/1997 00:00,MSC,Michael,Schumacher,German,1,Ferrari,Italian
+Monaco Grand Prix,Circuit de Monaco,Monaco,19/05/1996 00:00,\N,Olivier,Panis,French,1,Ligier,French
+Monaco Grand Prix,Circuit de Monaco,Monaco,28/05/1995 00:00,MSC,Michael,Schumacher,German,1,Benetton,Italian
+Monaco Grand Prix,Circuit de Monaco,Monaco,15/05/1994 00:00,MSC,Michael,Schumacher,German,1,Benetton,Italian
+Monaco Grand Prix,Circuit de Monaco,Monaco,23/05/1993 00:00,\N,Ayrton,Senna,Brazilian,1,McLaren,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,31/05/1992 00:00,\N,Ayrton,Senna,Brazilian,1,McLaren,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,12/05/1991 00:00,\N,Ayrton,Senna,Brazilian,1,McLaren,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,27/05/1990 00:00,\N,Ayrton,Senna,Brazilian,1,McLaren,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,07/05/1989 00:00,\N,Ayrton,Senna,Brazilian,1,McLaren,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,15/05/1988 00:00,\N,Alain,Prost,French,1,McLaren,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,31/05/1987 00:00,\N,Ayrton,Senna,Brazilian,1,Lotus,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,11/05/1986 00:00,\N,Alain,Prost,French,1,McLaren,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,19/05/1985 00:00,\N,Alain,Prost,French,1,McLaren,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,03/06/1984 00:00,\N,Alain,Prost,French,1,McLaren,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,15/05/1983 00:00,\N,Keke,Rosberg,Finnish,1,Williams,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,23/05/1982 00:00,\N,Riccardo,Patrese,Italian,1,Brabham,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,31/05/1981 00:00,\N,Gilles,Villeneuve,Canadian,1,Ferrari,Italian
+Monaco Grand Prix,Circuit de Monaco,Monaco,18/05/1980 00:00,\N,Carlos,Reutemann,Argentine,1,Williams,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,27/05/1979 00:00,\N,Jody,Scheckter,South African,1,Ferrari,Italian
+Monaco Grand Prix,Circuit de Monaco,Monaco,07/05/1978 00:00,\N,Patrick,Depailler,French,1,Tyrrell,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,22/05/1977 00:00,\N,Jody,Scheckter,South African,1,Wolf,Canadian
+Monaco Grand Prix,Circuit de Monaco,Monaco,30/05/1976 00:00,\N,Niki,Lauda,Austrian,1,Ferrari,Italian
+Monaco Grand Prix,Circuit de Monaco,Monaco,11/05/1975 00:00,\N,Niki,Lauda,Austrian,1,Ferrari,Italian
+Monaco Grand Prix,Circuit de Monaco,Monaco,26/05/1974 00:00,\N,Ronnie,Peterson,Swedish,1,Lotus,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,03/06/1973 00:00,\N,Jackie,Stewart,British,1,Tyrrell,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,14/05/1972 00:00,\N,Jean-Pierre,Beltoise,French,1,BRM,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,23/05/1971 00:00,\N,Jackie,Stewart,British,1,Tyrrell,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,10/05/1970 00:00,\N,Jochen,Rindt,Austrian,1,Lotus,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,18/05/1969 00:00,\N,Graham,Hill,British,1,Lotus,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,26/05/1968 00:00,\N,Graham,Hill,British,1,Lotus,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,07/05/1967 00:00,\N,Denny,Hulme,New Zealander,1,Brabham,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,22/05/1966 00:00,\N,Jackie,Stewart,British,1,BRM,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,30/05/1965 00:00,\N,Graham,Hill,British,1,BRM,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,10/05/1964 00:00,\N,Graham,Hill,British,1,BRM,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,26/05/1963 00:00,\N,Graham,Hill,British,1,BRM,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,03/06/1962 00:00,\N,Bruce,McLaren,New Zealander,1,Cooper,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,14/05/1961 00:00,\N,Stirling,Moss,British,1,Lotus,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,29/05/1960 00:00,\N,Stirling,Moss,British,1,Lotus,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,10/05/1959 00:00,\N,Jack,Brabham,Australian,1,Cooper,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,18/05/1958 00:00,\N,Maurice,Trintignant,French,1,Cooper,British
+Monaco Grand Prix,Circuit de Monaco,Monaco,19/05/1957 00:00,\N,Juan,Fangio,Argentine,1,Maserati,Italian
+Monaco Grand Prix,Circuit de Monaco,Monaco,13/05/1956 00:00,\N,Stirling,Moss,British,1,Maserati,Italian
+Monaco Grand Prix,Circuit de Monaco,Monaco,22/05/1955 00:00,\N,Maurice,Trintignant,French,1,Ferrari,Italian
+Monaco Grand Prix,Circuit de Monaco,Monaco,21/05/1950 00:00,\N,Juan,Fangio,Argentine,1,Alfa Romeo,Swiss

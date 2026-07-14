@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudioGB.co.za</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #111;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+            border-bottom: 1px solid #eee;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .logo span {
+            color: #c40000;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #c40000;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 100px 10%;
+            background-color: #f5f5f5;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #555;
+            max-width: 700px;
+            margin: auto;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            padding: 12px 30px;
+            background-color: #c40000;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #900000;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            padding: 30px;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: #c40000;
+        }
+
+        .card h3 {
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #555;
+            font-size: 14px;
+        }
+
+        .about {
+            background-color: #f5f5f5;
+            text-align: center;
+        }
+
+        .contact form {
+            max-width: 600px;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact input, .contact textarea {
+            margin-bottom: 15px;
+            padding: 12px;
+            border: 1px solid #ddd;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #111;
+            color: #aaa;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Studio<span>GB</span></div>
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Reliable Hosting. Clean Websites. Real Support.</h1>
+    <p>StudioGB provides web hosting, domain registration, business email setup, and professional website design for startups and small businesses.</p>
+    <button class="btn" onclick="scrollToContact()">Get Started</button>
+</section>
+
+<section id="services">
+    <div class="section-title">
+        <h2>Our Services</h2>
+    </div>
+    <div class="services">
+        <div class="card">
+            <h3>Web Hosting</h3>
+            <p>Fast, secure and reliable hosting solutions tailored for small to medium businesses.</p>
+        </div>
+        <div class="card">
+            <h3>Domain Registration</h3>
+            <p>Register and manage .co.za and international domains with ease.</p>
+        </div>
+        <div class="card">
+            <h3>Business Email</h3>
+            <p>Professional email accounts linked to your domain to build trust and credibility.</p>
+        </div>
+        <div class="card">
+            <h3>Website Design</h3>
+            <p>Simple, elegant and responsive websites built to showcase your brand professionally.</p>
+        </div>
+        <div class="card">
+            <h3>Support & Maintenance</h3>
+            <p>Ongoing technical support and limited maintenance to keep your website running smoothly.</p>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="about">
+    <div class="section-title">
+        <h2>About StudioGB</h2>
+    </div>
+    <p>StudioGB is focused on delivering affordable, reliable and professional web services. Our goal is to help local businesses establish a strong online presence with dependable hosting and clean design.</p>
+</section>
+
+<section id="contact" class="contact">
+    <div class="section-title">
+        <h2>Contact Us</h2>
+    </div>
+    <form onsubmit="handleSubmit(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 StudioGB.co.za | All Rights Reserved
+</footer>
+
+<script>
+    function scrollToContact() {
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function handleSubmit(event) {
+        event.preventDefault();
+        alert("Thank you for contacting StudioGB. We'll get back to you shortly.");
+    }
+</script>
+
+</body>
+</html>

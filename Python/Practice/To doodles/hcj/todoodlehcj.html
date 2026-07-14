@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDoodle Cloud Database App</title>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <style>
+        /* ==============================================================================
+           1. LAYOUT ENGINE (CSS)
+           ============================================================================== */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #f5f5f5;
+            padding: 20px;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+        }
+
+        .app-container {
+            display: grid;
+            grid-template-columns: 1fr 3fr;
+            grid-template-rows: auto 1fr;
+            gap: 15px;
+            width: 100%;
+            max-width: 1100px;
+            height: 100%;
+        }
+
+        .title-banner {
+            grid-column: span 2;
+            text-align: center;
+            padding: 12px;
+            background: white;
+            border: 1px solid #ccc;
+        }
+
+        .sidebar {
+            background: white;
+            border: 1px solid #ccc;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            overflow: hidden;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 5px;
+        }
+
+        button {
+            background-color: #f0f0f0;
+            border: 1px solid #a6a6a6;
+            padding: 8px 12px;
+            cursor: pointer;
+            font-size: 13px;
+            border-radius: 3px;
+        }
+
+        button:hover {
+            background-color: #e0e0e0;
+        }
+
+        .btn-group button {
+            flex: 1;
+        }
+
+        #task-list-view {
+            list-style: none;
+            overflow-y: auto;
+            flex-grow: 1;
+            border: 1px solid #ccc;
+        }
+
+        #task-list-view li {
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+            user-select: none;
+            font-size: 14px;
+        }
+
+        #task-list-view li.selected {
+            background-color: #0078d7;
+            color: white;
+        }
+
+        #task-list-view li.completed {
+            text-decoration: line-through;
+            color: gray;
+            background-color: #fafafa;
+        }
+        
+        #task-list-view li.selected.completed {
+            color: #d1e7ff;
+            background-color: #005a9e;
+        }
+
+        .content-panel {
+            background: white;
+            border: 1px solid #ccc;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        #task-name-heading {
+            font-size: 18px;
+            font-weight: bold;
+            padding-bottom: 5px;
+        }
+
+        #description-box {
+            width: 100%;
+            flex-grow: 1;
+            resize: none;
+            padding: 12px;
+            font-size: 14px;
+            border: 1px solid #ccc;
+            outline: none;
+        }
+
+        .action-bar {
+            display: flex;
+            justify-content: flex-end;
+            gap: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <header class="title-banner">
+            <h1>ToDoodle</h1>
+        </header>
+
+        <aside class="sidebar">
+            <div class="btn-group">
+                <button id="create-btn">Create Task</button>
+                <button id="delete-btn">Delete Task</button>
+            </div>
+            <ul id="task-list-view"></ul>
+        </aside>
+
+        <main class="content-panel">
+            <h2 id="task-name-heading">Task Name</h2>
+            <textarea id="description-box" placeholder="Select a task to edit notes..."></textarea>
+            
+            <div class="action-bar">
+                <button id="toggle-btn">Toggle Status</button>
+                <button id="save-btn">Save</button>
+            </div>
+        </main>
+
+    </div>
+
+    <script>
+        // --- CONFIGURATION SETUP ---
+        // Replace these values with your actual cloud database credentials
+        const SUPABASE_URL = 'YOUR_SUPABASE_URL';
+        const SUPABASE_ANON_KEY = 'YOUR_SUPABASE_ANON_KEY';
+
+        // Initialize the cloud database engine client
+        const supabase = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+
+        // Core App Logic State Controller Array
+        let tasks = [];
+        let currentSelectedTaskName = null;
+
+        // DOM Element Cache Selectors
+        const taskListView = document.getElementById('task-list-view');
+        const taskNameHeading = document.getElementById('task-name-heading');
+        const descriptionBox = document.getElementById('description-box');
+        const createBtn = document.getElementById('create-btn');
+        const deleteBtn = document.getElementById('delete-btn');
+        const toggleBtn = document.getElementById('toggle-btn');
+        const saveBtn = document.getElementById('save-btn');
+
+        // Automatically pull database data on startup
+        window.addEventListener('DOMContentLoaded', loadTasksFromCloud);
+
+        async function loadTasksFromCloud() {
+            if(SUPABASE_URL === 'YOUR_SUPABASE_URL') {
+                alert("Please add your Supabase URL and Key inside the code to connect to your live database!");
+                return;
+            }
+            
+            // Read rows cleanly from your cloud database table
+            const { data, error } = await supabase
+                .from('tasks')
+                .select('name, status, description');
+
+            if (error) {
+                console.error('Error fetching data from cloud database:', error);
+            } else {
+                tasks = data;
+                renderSidebar();
+            }
+        }
+
+        createBtn.addEventListener('click', async () => {
+            const taskName = prompt("Enter new task name:");
+            if (taskName === null) return;
+            
+            const cleanName = taskName.trim();
+            if (!cleanName) return alert("Task name cannot be empty.");
+
+            if (tasks.some(t => t.name.toLowerCase() === cleanName.toLowerCase())) {
+                return alert("This task already exists.");
+            }
+
+            const newTask = {
+                name: cleanName,
+                status: 'Active',
+                description: `Description details for {cleanName}...`
+            };
+
+            // Write row out to cloud table
+            const { error } = await supabase
+                .from('tasks')
+                .insert([newTask]);
+
+            if (!error) {
+                tasks.push(newTask);
+                renderSidebar();
+            } else {
+                alert("Database save error: " + error.message);
+            }
+        });
+
+        deleteBtn.addEventListener('click', async () => {
+            const highlightedItems = document.querySelectorAll('#task-list-view li.selected');
+            if (highlightedItems.length === 0) return alert("Please select tasks from the sidebar to delete.");
+
+            const namesToDelete = Array.from(highlightedItems).map(li => li.dataset.name);
+            if (namesToDelete.length > 1 && !confirm(`Bulk delete ${namesToDelete.length} tasks?`)) return;
+
+            // Delete matching rows cleanly via network query
+            const { error } = await supabase
+                .from('tasks')
+                .delete()
+                .in('name', namesToDelete);
+
+            if (!error) {
+                tasks = tasks.filter(t => !namesToDelete.includes(t.name));
+                if (namesToDelete.includes(currentSelectedTaskName)) {
+                    currentSelectedTaskName = null;
+                    taskNameHeading.innerText = "Task Name";
+                    descriptionBox.value = "";
+                }
+                renderSidebar();
+            } else {
+                alert("Deletion failed: " + error.message);
+            }
+        });
+
+        saveBtn.addEventListener('click', async () => {
+            if (!currentSelectedTaskName) return alert("Select a task first.");
+
+            const targetTask = tasks.find(t => t.name === currentSelectedTaskName);
+            if (targetTask) {
+                targetTask.description = descriptionBox.value;
+
+                // Update the description row matching the target task name
+                const { error } = await supabase
+                    .from('tasks')
+                    .update({ description: targetTask.description })
+                    .eq('name', currentSelectedTaskName);
+
+                if (!error) {
+                    alert(`Changes to '${currentSelectedTaskName}' safely saved to database!`);
+                }
+            }
+        });
+
+        toggleBtn.addEventListener('click', async () => {
+            if (!currentSelectedTaskName) return alert("Select a task first.");
+
+            const targetTask = tasks.find(t => t.name === currentSelectedTaskName);
+            if (targetTask) {
+                targetTask.status = targetTask.status === 'Active' ? 'Complete' : 'Active';
+
+                // Update status flag field data on the cloud database
+                const { error } = await supabase
+                    .from('tasks')
+                    .update({ status: targetTask.status })
+                    .eq('name', currentSelectedTaskName);
+
+                if (!error) {
+                    renderSidebar();
+                }
+            }
+        });
+
+        function renderSidebar() {
+            taskListView.innerHTML = '';
+            
+            // Sorting rule logic layout management matching our requirements
+            const sortedTasks = [...tasks].sort((a, b) => (a.status === 'Complete' && b.status === 'Active' ? 1 : -1));
+
+            sortedTasks.forEach((task) => {
+                const li = document.createElement('li');
+                li.innerText = task.status === 'Complete' ? `${task.name} [Done]` : task.name;
+                li.dataset.name = task.name;
+
+                if (task.status === 'Complete') li.classList.add('completed');
+                if (task.name === currentSelectedTaskName) li.classList.add('selected');
+
+                li.addEventListener('click', (e) => {
+                    if (e.ctrlKey || e.metaKey) {
+                        li.classList.toggle('selected');
+                    } else {
+                        document.querySelectorAll('#task-list-view li').forEach(el => el.classList.remove('selected'));
+                        li.classList.add('selected');
+                        currentSelectedTaskName = task.name;
+                        taskNameHeading.innerText = task.name;
+                        descriptionBox.value = task.description;
+                    }
+                });
+                taskListView.appendChild(li);
+            });
+        }
+    </script>
+</body>
+</html>

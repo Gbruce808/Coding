@@ -1,0 +1,5 @@
+Have user Select car 1 and car 2
+    *   This allows two Car_ocbjects in memory 
+Using their specs to provide an algorithm that calculates there 1/4 mile time and compare the it to see which car would win
+    *   
+show winner 

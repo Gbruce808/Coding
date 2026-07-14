@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Goal Task Tracker</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+        margin: 0;
+        padding: 20px;
+    }
+
+    h1, h2, h3 {
+        margin: 0 0 10px 0;
+    }
+
+    .container {
+        max-width: 1100px;
+        margin: auto;
+    }
+
+    .card {
+        background: white;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        margin-bottom: 15px;
+    }
+
+    input, textarea, button {
+        width: 100%;
+        padding: 8px;
+        margin: 5px 0;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+
+    button {
+        background: #2563eb;
+        color: white;
+        border: none;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #1d4ed8;
+    }
+
+    .delete-btn {
+        background: #dc2626;
+    }
+
+    .delete-btn:hover {
+        background: #b91c1c;
+    }
+
+    .subtask {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .completed {
+        text-decoration: line-through;
+        color: gray;
+    }
+
+    .small {
+        font-size: 12px;
+        color: gray;
+    }
+
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>Goal & Task Tracker</h1>
+
+    <div class="card">
+        <h2>Create Goal</h2>
+        <input id="goalName" placeholder="Goal Name">
+        <textarea id="goalDesc" placeholder="Description"></textarea>
+        <textarea id="goalComments" placeholder="Comments"></textarea>
+        <button onclick="addGoal()">Add Goal</button>
+    </div>
+
+    <h2>Active Goals</h2>
+    <div id="goals"></div>
+
+    <h2>Completed Goals</h2>
+    <div id="completedGoals"></div>
+</div>
+
+<script>
+let goals = [];
+let completedGoals = [];
+
+function timestamp() {
+    return new Date().toLocaleString();
+}
+
+function addGoal() {
+    const name = document.getElementById("goalName").value;
+    if (!name) return;
+
+    const goal = {
+        id: Date.now(),
+        name,
+        description: document.getElementById("goalDesc").value,
+        comments: document.getElementById("goalComments").value,
+        createdAt: timestamp(),
+        tasks: []
+    };
+
+    goals.push(goal);
+    clearGoalInputs();
+    render();
+}
+
+function clearGoalInputs() {
+    document.getElementById("goalName").value = "";
+    document.getElementById("goalDesc").value = "";
+    document.getElementById("goalComments").value = "";
+}
+
+function addTask(goalId) {
+    const goal = goals.find(g => g.id === goalId);
+    const name = document.getElementById(`taskName-${goalId}`).value;
+    if (!name) return;
+
+    goal.tasks.push({
+        id: Date.now(),
+        name,
+        description: document.getElementById(`taskDesc-${goalId}`).value,
+        comments: document.getElementById(`taskComments-${goalId}`).value,
+        createdAt: timestamp(),
+        subtasks: []
+    });
+
+    render();
+}
+
+function addSubtask(goalId, taskId) {
+    const goal = goals.find(g => g.id === goalId);
+    const task = goal.tasks.find(t => t.id === taskId);
+    const name = document.getElementById(`subtaskName-${taskId}`).value;
+    if (!name) return;
+
+    task.subtasks.push({
+        id: Date.now(),
+        name,
+        description: document.getElementById(`subtaskDesc-${taskId}`).value,
+        comments: document.getElementById(`subtaskComments-${taskId}`).value,
+        createdAt: timestamp(),
+        completed: false
+    });
+
+    render();
+}
+
+function toggleSubtask(goalId, taskId, subtaskId) {
+    const goal = goals.find(g => g.id === goalId);
+    const task = goal.tasks.find(t => t.id === taskId);
+    const subtask = task.subtasks.find(s => s.id === subtaskId);
+    subtask.completed = !subtask.completed;
+
+    checkGoalCompletion(goal);
+    render();
+}
+
+function checkGoalCompletion(goal) {
+    if (goal.tasks.length === 0) return;
+
+    const completedTasks = goal.tasks.filter(task =>
+        task.subtasks.length > 0 && task.subtasks.every(s => s.completed)
+    );
+
+    if (completedTasks.length === goal.tasks.length) {
+        goals = goals.filter(g => g.id !== goal.id);
+        completedGoals.push(goal);
+    }
+}
+
+function deleteGoal(goalId) {
+    goals = goals.filter(g => g.id !== goalId);
+    render();
+}
+
+function goalCompletion(goal) {
+    if (goal.tasks.length === 0) return 0;
+
+    const completed = goal.tasks.filter(task =>
+        task.subtasks.length > 0 && task.subtasks.every(s => s.completed)
+    ).length;
+
+    return Math.round((completed / goal.tasks.length) * 100);
+}
+
+function render() {
+    const goalsDiv = document.getElementById("goals");
+    const completedDiv = document.getElementById("completedGoals");
+
+    goalsDiv.innerHTML = "";
+    completedDiv.innerHTML = "";
+
+    goals.forEach(goal => {
+        const goalCard = document.createElement("div");
+        goalCard.className = "card";
+        goalCard.innerHTML = `
+            <h3>${goal.name}</h3>
+            <div class="small">Created: ${goal.createdAt}</div>
+            <p>${goal.description}</p>
+            <p><i>${goal.comments}</i></p>
+            <strong>Completion: ${goalCompletion(goal)}%</strong>
+            <button class="delete-btn" onclick="deleteGoal(${goal.id})">Delete Goal</button>
+            <hr>
+            <h4>Add Task</h4>
+            <input id="taskName-${goal.id}" placeholder="Task Name">
+            <textarea id="taskDesc-${goal.id}" placeholder="Description"></textarea>
+            <textarea id="taskComments-${goal.id}" placeholder="Comments"></textarea>
+            <button onclick="addTask(${goal.id})">Add Task</button>
+        `;
+
+        goal.tasks.forEach(task => {
+            const taskDiv = document.createElement("div");
+            taskDiv.className = "card";
+            taskDiv.innerHTML = `
+                <h4>${task.name}</h4>
+                <div class="small">Created: ${task.createdAt}</div>
+                <p>${task.description}</p>
+                <p><i>${task.comments}</i></p>
+                <h5>Add Subtask</h5>
+                <input id="subtaskName-${task.id}" placeholder="Subtask Name">
+                <textarea id="subtaskDesc-${task.id}" placeholder="Description"></textarea>
+                <textarea id="subtaskComments-${task.id}" placeholder="Comments"></textarea>
+                <button onclick="addSubtask(${goal.id}, ${task.id})">Add Subtask</button>
+            `;
+
+            task.subtasks.forEach(sub => {
+                const subDiv = document.createElement("div");
+                subDiv.className = "subtask";
+                subDiv.innerHTML = `
+                    <input type="checkbox" ${sub.completed ? "checked" : ""}
+                    onchange="toggleSubtask(${goal.id}, ${task.id}, ${sub.id})">
+                    <span class="${sub.completed ? "completed" : ""}">${sub.name}</span>
+                `;
+                taskDiv.appendChild(subDiv);
+            });
+
+            goalCard.appendChild(taskDiv);
+        });
+
+        goalsDiv.appendChild(goalCard);
+    });
+
+    completedGoals.forEach(goal => {
+        const div = document.createElement("div");
+        div.className = "card";
+        div.innerHTML = `<h3>${goal.name}</h3><div class="small">Completed</div>`;
+        completedDiv.appendChild(div);
+    });
+}
+
+</script>
+</body>
+</html>

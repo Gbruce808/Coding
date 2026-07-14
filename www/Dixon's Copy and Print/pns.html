@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viepwport" content="width=device-width,initial-scale=1.0">
+        <meta charset="utf-8">
+        <title>Dixon's Copy and Print</title>
+
+        <style>
+            html    {
+                height: 100%
+            }
+            body {
+                margin: 0;
+                background-color: rgb(161, 145, 255);
+                flex-direction: column;
+                height:100%;
+                max-width: 100%;
+                overflow-y: auto;
+                overflow-x: hidden;
+            }
+
+            header {
+                display: flex;
+                justify-content: center;    /* Centers the title */
+                align-items: center;
+                height: 13vh;
+                background-color: white;
+                padding: 0 20px;            /* Optional: adds padding to prevent touching the edges */
+            }
+
+            #logo {
+                position: absolute;         /* Keeps logo in the left corner */
+                left: 0;
+                height: 13vh;
+            }
+
+            #logo img {
+                height: 13vh;
+                width: auto;
+                z-index: 1;
+            }
+
+            .headtitle {
+                display: flex;               /* Flex ensures inline behavior for both text parts */
+                align-items: center;         /* Vertically center both pieces of text */
+                font-family: Impact;
+                font-size: 64px;
+                color: red;
+                gap: 10px;                   /* Adds space between red and white text */
+            }
+
+            .blacktext {
+                color: black;
+                font-size: 24px;             /* Smaller font size for white text */
+            }
+            
+            nav {
+                display: flex;
+                justify-content: space-evenly;
+                background-color: rgb(83, 57, 199);
+                height: 5vh;
+                align-items: center;
+                
+
+            }
+
+            .navbar {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-size: 16px;
+                font-weight: bold;
+                width: 25%;
+                height: 100%;
+                text-decoration: none;
+                z-index: 2;
+                
+            }
+
+            .navbar a{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-decoration: none;
+                height: 100%;
+                width: 100%;
+                color: white;
+            }
+
+            .navbar a:hover   {
+                background-color: rgb(41, 32, 83);
+                color: red;
+                height: 115%;
+                border: 1px solid white;
+            }
+
+            #mainsection    {
+                height: 100%;
+            }
+
+
+
+            #pnslist h1 {
+                text-align: center;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-size: 60px;
+            }
+
+            .pnsrow    {
+                display: flex;
+                justify-content: space-evenly;
+                align-items: flex-start;
+                flex-wrap: wrap;
+                height: 20vh;
+            }
+
+            .pnsitem    {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-size: 20px;
+                text-align: center;
+                height: 90px;
+                width: 20%;
+            }
+
+            .pnsitem img   {
+                height: 100px;
+                width: 100px;
+                border-radius: 50%;
+                border: 2px solid red;
+            }
+
+            .pnsitem img:hover{
+                height: 150%;
+                width: 150px;
+                z-index: 10;
+                border-radius: 0%;
+                border: none;
+            }
+
+            #addedText  {
+                text-align: center;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                font-size: 30px;
+                font-weight: bold;
+            }
+
+
+            #footer {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                width: 100%;
+                background-color: rgb(41, 25, 109);
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                color: white;
+                padding: 20px;
+                box-sizing: border-box;
+            }
+            
+            #footer *   {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            .footertext {
+                text-align: center;
+                width: 50%;
+                padding: 20px; /* Add spacing instead */
+            }
+
+            .footerimg  {
+                width: 50%;
+                display: flex;
+                justify-content: flex-end;
+                align-items: center;
+                padding: 20px;
+            }
+
+            .footerimg img{
+                height: 300px;
+                width: auto;
+                position: static; /* Let Flexbox handle layout */
+            }
+
+            .footertext ul {
+                list-style-type: none;
+                margin-top: 0px;
+            }
+
+            .footertext ul li{
+                font-size: 16px;
+                
+            }
+
+            .footertext ul li a {
+                text-decoration: none;
+                color: rgb(221, 6, 6);
+            }
+
+
+        </style>
+
+    </head>
+    <body>
+
+        <!--This is the header section which includes the navigation bar-->
+        <section id="header">
+            <header>
+                <div id="logo"><a href="index.html"><img src="./IMAGES/DIXONS.png"></a></div>
+                <div class="headtitle">DIXON'S<br><span class="blacktext">Copy and Print</span>
+                </div>
+            </header>
+            
+            <nav>
+                <div class="navbar"><a href="index.html">HOME</a></div>
+                <div class="navbar"><a href="pns.html">PRODUCTS & SERVICES</a></div>
+                <div class="navbar"><a href="about.html">ABOUT</a></div>
+                <div class="navbar"><a href="contact.html">CONTACT</a></div>
+            </nav>
+        </section>
+
+        <!--This is the section which holds media and information-->
+        <section id="mainsection">
+            
+            <div id="pnslist">
+                <h1> PRODUCTS AND SERVICES</h1>
+
+                <div class="pnsrow">
+
+                    <div class="pnsitem">
+                        <h5>Printing</h5>
+                        <img src="./IMAGES/prodandserv/printer.png">
+                    </div>
+
+                    <div class="pnsitem">
+                        <h5>Stationery</h5>
+                        <img src="./IMAGES/prodandserv/stationary.png">
+                    </div>
+
+                    <div class="pnsitem">
+                        <h5>Typing</h5>
+                        <img src="./IMAGES/prodandserv/typing.png">  
+                    </div>  
+
+                    <div class="pnsitem">
+                        <h5>Business Plans</h5>
+                        <img src="./IMAGES/prodandserv/businessplans.png">
+                    </div>
+
+
+                </div>
+
+                <div class="pnsrow">
+                    <div class="pnsitem">
+                        <h5>Laminating</h5>
+                        <img src="./IMAGES/prodandserv/laminating.png">
+                    </div>
+
+                    <div class="pnsitem">
+                        <h5>Binding</h5>
+                        <img src="./IMAGES/prodandserv/bind.png">
+                    </div>
+                    <div class="pnsitem">
+                        <h5>Stickers</h5>
+                        <img src="./IMAGES/prodandserv/stickers.png">
+                    </div>
+                    <div class="pnsitem">
+                        <h5>Vehicle Magnets</h5>
+                        <img src="./IMAGES/prodandserv/vehiclemagnets.jpg">
+                    </div>
+
+                </div>
+                <div class="pnsrow">
+                    
+                    <div class="pnsitem">
+                        <h5>Building Plans</h5>
+                        <img src="./IMAGES/prodandserv/buildingplans.png">
+                    
+                    </div>
+                    
+                    <div class="pnsitem">
+                        <h5>Banners</h5>
+                        <img src="./IMAGES/prodandserv/banner.png">
+                    
+                    </div>
+                    
+                    <div class="pnsitem">
+                        <h5>T-Shirt Printing</h5>
+                        <img src="./IMAGES/prodandserv/tshirtprint.png">
+                    
+                    </div>
+                    
+                    <div class="pnsitem">
+                        <h5>Posters</h5>
+                        <img src="./IMAGES/prodandserv/posters.png">
+                    </div>
+                </div>
+
+                <p id="addedText">Here at Dixon's Copy and Print we provide quality products and services at the best price, <br>contact us <a href="contact.html">here</a> or visit our store and become one of our happy customers! <br><br>
+                   ALL THIS AND MUCH MORE!</p>
+
+            </div>
+        </section>
+
+        <!--This section is the Footer-->
+        <footer id="footer">
+
+            <div class="footertext">
+                <ul>
+                    <h2>Contact Us</h2>
+                    <li>Tel: +27 41 457 3990<br><br>
+                        Cell: +27 78 626 6863<br><br></li>
+                    <li>Email: <a href="mailto:dixonstationary@gmail.com"> dixonstationary@gmail.com<br><br></a></li>
+                    <li>Address: 114 Beetlestone Rd, Parkside<br>Port Elizabeth</li>
+                </ul>
+            </div>
+
+            <div class="footerimg">
+                <img src="./IMAGES/DIXONS.png">
+            </div>
+       
+        </footer>
+
+    </body>
+
+
+
+
+
+
+</html>

@@ -1,0 +1,8 @@
+Fish bag
+
+Contains the fish you catch during the game
+Doesnt have any weight limits 
+starts of at = 0
+when you catch a fish you choose whether or not to keep it
+If you decide to keep a fish a record of the fish in recorded to a list 
+the weight of the fish you caught is added to the total weight of the bag

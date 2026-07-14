@@ -1,0 +1,8 @@
+A productivity application that would allow me to: 
+
+make notes and export them into text files.
+set tasks with completion status and subtasks
+
+AXXESS DATABASE Credentials
+zdunszpa_GB
+4729@GB0490

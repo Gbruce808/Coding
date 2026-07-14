@@ -1,0 +1,111 @@
+Type,Level,Name,Element,Mod Input,Mod Output,Card Mod,Up,Right,Down,Left,Card Ability 1,Card Ability 2
+Monster,1,Geezard,,1,5,Screw,1,4,1,5,Geezard,
+Monster,1,Funguar,,1,1,M-Stone Piece,5,1,1,3,Funguar,
+Monster,1,Bite Bug,,1,1,M-Stone Piece,1,3,3,5,Bite Bug,
+Monster,1,Red Bat,,1,1,Vampire Fang,6,1,1,2,Red Bat,
+Monster,1,Blobra,,4,1,Rune Armlet,2,3,1,5,Blobra,
+Monster,1,Gayla,Thunder,1,1,Mystery Fluid,2,1,4,4,Gayla,
+Monster,1,Gesper,,1,1,Black Hole,1,5,4,1,Gesper,
+Monster,1,Fastitocalon-F,Earth,5,1,Water Crystal,3,5,2,1,Fastitocalon-F,
+Monster,1,Blood Soul,,1,1,Zombie Powder,2,1,6,1,Blood Soul,
+Monster,1,Caterchipillar,,1,1,Spider Web,4,2,4,3,Caterchipillar,
+Monster,1,Cockatrice,Thunder,1,1,Cockatrice Pinion,2,1,2,6,Cockatrice,
+Monster,2,Grat,,1,1,Magic Stone,7,1,3,1,Grat,
+Monster,2,Buel,,1,1,Magic Stone,6,2,2,3,Buel,
+Monster,2,Mesmerize,,1,1,Mesmerize Blade,5,3,3,4,Mesmerize,
+Monster,2,Glacial Eye,Ice,1,1,Arctic Wind,6,1,4,3,Glacial Eye,
+Monster,2,Belhelmel,,1,1,Saw Blade,3,4,5,3,Belhelmel,
+Monster,2,Thrustaevis,Wind,1,1,Shear Feather,5,3,2,5,Thrustaevis,
+Monster,2,Anacondaur,Poison,1,1,Venom Fang,5,1,3,5,Anacondaur,
+Monster,2,Creeps,Thunder,5,1,Coral Fragment,5,2,5,2,Creeps,
+Monster,2,Grendel,Thunder,1,1,Dragon Fin,4,4,5,2,Grendel,
+Monster,2,Jelleye,,1,1,Magic Stone,3,2,1,7,Jelleye,
+Monster,2,Grand Mantis,,1,1,Sharp Spike,5,2,5,3,Grand Mantis,
+Monster,3,Forbidden,,1,1,Betrayal Sword,6,6,3,2,Forbidden,
+Monster,3,Armadodo,Earth,1,1,Dino Bone,6,3,1,6,Armadodo,
+Monster,3,Tri-Face,Poison,1,1,Curse Spike,3,5,5,5,Tri-Face,
+Monster,3,Fastitocalon,Earth,1,1,Water Crystal,7,5,3,1,Fastitocalon,
+Monster,3,Snow Lion,Ice,1,1,North Wind,7,1,5,3,Snow Lion,
+Monster,3,Ochu,,1,1,Ochu Tentacle,5,6,3,3,Ochu,
+Monster,3,SAM08G,Fire,1,1,Running Fire,5,6,2,4,SAM08G,
+Monster,3,Death Claw,Fire,1,1,Sharp Spike,4,4,7,2,Death Claw,
+Monster,3,Cactuar,,1,1,Cactus Thorn,6,2,6,3,Cactuar,
+Monster,3,Tonberry,,1,1,Chef's Knife,3,6,4,4,Tonberry,
+Monster,3,Abyss Worm,Earth,1,1,Windmill,7,2,3,5,Abyss Worm,
+Monster,4,Turtapod,,5,1,Healing Mail,2,3,6,7,Turtapod,
+Monster,4,Vysage,,1,1,Wizard Stone,6,5,4,5,,
+Monster,4,T-Rexaur,,2,1,Dino Bone,4,6,2,7,T-Rexaur,
+Monster,4,Bomb,Fire,1,1,Bomb Fragment,2,7,6,3,Bomb,
+Monster,4,Blitz,Thunder,1,1,Dynamo Stone,1,6,4,7,Blitz,
+Monster,4,Wendigo,,1,1,Steel Orb,7,3,1,6,Wendigo,
+Monster,4,Torama,,5,1,Life Ring,7,4,4,4,Torama,
+Monster,4,Imp,,1,1,Wizard Stone,3,7,3,6,Imp,
+Monster,4,Blue Dragon,Poison,4,1,Fury Fragment,6,2,7,3,Blue Dragon,
+Monster,4,Adamantoise,Earth,3,1,Turtle Shell,4,5,5,6,Adamantoise,
+Monster,4,Hexadragon,Fire,3,1,Red Fang,7,5,4,3,Hexadragon,
+Monster,5,Iron Giant,,3,1,Star Fragment,6,5,6,5,Iron Giant,
+Monster,5,Behemoth,,10,1,Barrier,3,6,5,7,Behemoth,
+Monster,5,Chimera,Water,10,1,Regen Ring,7,6,5,3,Chimera,
+Monster,5,PuPu,,1,1,Hungry Cookpot,3,A,2,1,,
+Monster,5,Elastoid,,1,1,Steel Pipe,6,2,6,7,Elastoid,
+Monster,5,GIM47N,,1,10,Fast Ammo,5,5,7,4,GIM47N,
+Monster,5,Malboro,Poison,4,1,Malboro Tentacle,7,7,4,2,Malboro,
+Monster,5,Ruby Dragon,Fire,10,1,Inferno Fang,7,2,7,4,Ruby Dragon,
+Monster,5,Elnoyle,,10,1,Energy Crystal,5,3,7,6,Elnoyle,
+Monster,5,Tonberry King,,1,1,Chef's Knife,4,6,7,4,Fastitocalon,Malboro
+Monster,5,Biggs Wedge,,1,1,X-Potion,6,6,2,7,Snow Lion,Funguar
+Boss,6,Fujin Raijin,,1,1,X-Potion,2,8,8,4,Iron Giant,Jelleye
+Boss,6,Elvoret,Wind,1,10,Death Stone,7,8,3,4,Ochu,Bite Bug
+Boss,6,X-ATM092,,2,1,Turtle Shell,4,8,7,3,SAM08G,Red Bat
+Boss,6,Granaldo,,1,1,G-Returner,7,2,8,5,Death Claw,Blobra
+Boss,6,Gerogero,Poison,10,1,Circlet,1,8,8,3,Cactuar,Gayla
+Boss,6,Iguion,,1,1,Cockatrice Pinion,8,2,8,2,Tonberry,Gesper
+Boss,6,Abadon,,1,30,Dark Ammo,6,8,4,5,Abyss Worm,Blood Soul
+Boss,6,Trauma,,1,30,Demolition Ammo,4,8,5,6,Turtapod,Caterchipillar
+Boss,6,Oilboyle,,1,30,Fire Ammo,1,8,4,8,GIM47N,Cockatrice
+Boss,6,Shumi Tribe,,5,1,Gambler Spirit,6,5,8,4,T-Rexaur,Grat
+Boss,6,Krysta,,1,10,Holy Stone,7,5,8,1,Bomb,Buel
+Boss,7,Propagator,,1,1,G-Mega-Potion,8,4,4,8,Blitz,Mesmerize
+Boss,7,Jumbo Cactuar,,1,1,Cactus Thorn,8,8,4,4,Wendigo,Glacial Eye
+Boss,7,Tri-Point,Thunder,40,1,Jet Engine,8,5,2,8,Torama,Belhelmel
+Boss,7,Gargantua,,10,1,Strength Love,5,6,6,8,Imp,Thrustaevis
+Boss,7,Mobile Type 8,,1,10,Shell Stone,8,6,7,3,Anacondaur,Blue Dragon
+Boss,7,Sphinxara,,1,1,G-Mega-Potion,8,3,5,8,Adamantoise,Creeps
+Boss,7,Tiamat,,1,10,Flare Stone,8,8,5,4,Hexadragon,Grendel
+Boss,7,BGH251F2,,1,10,Protect Stone,5,7,8,5,Behemoth,Grand Mantis
+Boss,7,Red Giant,,1,5,Meteor Stone,6,8,4,7,Chimera,Forbidden
+Boss,7,Catoblepas,,1,1,Rename Card,1,8,7,7,Armadodo,Elnoyle
+Boss,7,Ultima Weapon,,1,1,Ultima Stone,7,7,2,8,Elastoid,Tri-Face
+Guardian Force,8,Chubby Chocobo,,1,100,LuvLuvG,4,4,8,9,,
+Guardian Force,8,Angelo,,1,100,Elixir,9,6,7,3,,
+Guardian Force,8,Gilgamesh,,1,10,Holy War,3,7,9,6,,
+Guardian Force,8,MiniMog,,1,100,Pet House,9,3,9,2,,
+Guardian Force,8,Chicobo,,1,100,Gysahl Green,9,4,8,4,,
+Guardian Force,8,Quezacotl,Thunder,1,100,Dynamo Stone,2,9,9,4,,
+Guardian Force,8,Shiva,Ice,1,100,North Wind,6,7,4,9,,
+Guardian Force,8,Ifrit,Fire,1,3,Elem Atk,9,6,2,8,,
+Guardian Force,8,Siren,,1,3,Status Atk,8,9,6,2,,
+Guardian Force,8,Sacred,Earth,1,100,Dino Bone,5,1,9,9,,
+Guardian Force,8,Minotaur,Earth,1,10,Adamantine,9,5,2,9,,
+Guardian Force,9,Carbuncle,,1,3,Glow Curtain,8,4,A,4,,
+Guardian Force,9,Diablos,,1,100,Black Hole,5,A,8,3,,
+Guardian Force,9,Leviathan,Water,1,3,Doc's Code,7,A,1,7,,
+Guardian Force,9,Odin,,1,100,Dead Spirit,8,A,3,5,,
+Guardian Force,9,Pandemona,Wind,1,100,Windmill,A,1,7,7,,
+Guardian Force,9,Cerberus,,1,100,Lightweight,7,4,6,A,,
+Guardian Force,9,Alexander,Holy,1,3,Moon Curtain,9,A,4,2,,
+Guardian Force,9,Phoenix,Fire,1,3,Phoenix Spirit,7,2,7,A,,
+Guardian Force,9,Bahamut,,1,100,Megalixir,A,8,2,6,,
+Guardian Force,9,Doomtrain,Poison,1,3,Status Guard,3,1,A,A,,
+Guardian Force,9,Eden,,1,3,Monk's Code,4,4,9,A,,
+Player,10,Ward,,1,3,Gaea's Ring,A,7,2,8,,
+Player,10,Kiros,,1,3,Accelerator,6,7,6,A,,
+Player,10,Laguna,,1,100,Hero,5,A,3,9,,
+Player,10,Selphie,,1,3,Elem Guard,A,8,6,4,,
+Player,10,Quistis,,1,3,Samantha Soul,9,6,A,2,,
+Player,10,Irvine,,1,3,Rocket Engine,2,6,9,A,,
+Player,10,Zell,,1,3,Hyper Wrist,8,5,A,6,,
+Player,10,Rinoa,,1,3,Magic Armlet,4,A,2,A,,
+Player,10,Edea,,1,3,Royal Crown,A,A,3,3,,
+Player,10,Seifer,,1,3,Diamond Amor,6,9,A,4,,
+Player,10,Squall,,1,3,Three Star,A,4,6,9,,

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viepwport" content="width=device-width,initial-scale=1.0">
+        <meta charset="utf-8">
+        <title>Dixon's Copy and Print</title>
+
+        <style>
+            html    {
+                height: 100%
+            }
+            body {
+                margin: 0;
+                background-color: rgb(125, 255, 255);
+                flex-direction: column;
+                height:100%;
+                overflow-x: hidden;
+            }
+
+            header {
+                display: flex;
+                justify-content: center;    /* Centers the title */
+                align-items: center;
+                height: 13vh;
+                background-color: white;
+                padding: 0 20px;            /* Optional: adds padding to prevent touching the edges */
+            }
+
+            #logo {
+                position: absolute;         /* Keeps logo in the left corner */
+                left: 0;
+                height: 13vh;
+            }
+
+            #logo img {
+                height: 13vh;
+                width: auto;
+                z-index: 1;
+            }
+
+            .headtitle {
+                display: flex;               /* Flex ensures inline behavior for both text parts */
+                align-items: center;         /* Vertically center both pieces of text */
+                font-family: Impact;
+                font-size: 64px;
+                color: red;
+                gap: 10px;                   /* Adds space between red and white text */
+            }
+
+            .blacktext {
+                color: black;
+                font-size: 24px;             /* Smaller font size for white text */
+            }
+            
+            nav {
+                display: flex;
+                justify-content: space-evenly;
+                background-color: rgb(83, 57, 199);
+                height: 5vh;
+                align-items: center;
+                
+
+            }
+
+            .navbar {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                font-size: 16px;
+                font-weight: bold;
+                width: 25%;
+                height: 100%;
+                text-decoration: none;
+                z-index: 2;
+                
+            }
+
+            .navbar a{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                text-decoration: none;
+                height: 100%;
+                width: 100%;
+                color: white;
+            }
+
+            .navbar a:hover   {
+                background-color: rgb(41, 32, 83);
+                color: red;
+                height: 115%;
+                border: 1px solid white;
+            }
+
+            #mainsection    {
+                flex: 1;
+            }  
+
+
+            #mainsection p{
+                font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+                font-size: 24px;
+                text-align: center;
+            }
+
+
+            #footer {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                width: 100%;
+                background-color: rgb(41, 25, 109);
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+                color: white;
+                padding: 20px;
+                box-sizing: border-box;
+            }
+            
+            #footer *   {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            .footertext {
+                text-align: center;
+                width: 50%;
+                padding: 20px; /* Add spacing instead */
+            }
+
+            .footerimg  {
+                width: 50%;
+                display: flex;
+                justify-content: flex-end;
+                align-items: center;
+                padding: 20px;
+            }
+
+            .footerimg img{
+                height: 300px;
+                width: auto;
+                position: static; /* Let Flexbox handle layout */
+            }
+
+            .footertext ul {
+                list-style-type: none;
+                margin-top: 0px;
+            }
+
+            .footertext ul li{
+                font-size: 16px;
+                
+            }
+
+            .footertext ul li a {
+                text-decoration: none;
+                color: rgb(221, 6, 6);
+            }
+
+
+        </style>
+
+    </head>
+    <body>
+
+        <!--This is the header section which includes the navigation bar-->
+        <section id="header">
+            <header>
+                <div id="logo"><a href="index.html"><img src="./IMAGES/DIXONS.png"></a></div>
+                <div class="headtitle">DIXON'S<br><span class="blacktext">Copy and Print</span>
+                </div>
+            </header>
+            
+            <nav>
+                <div class="navbar"><a href="index.html">HOME</a></div>
+                <div class="navbar"><a href="pns.html">PRODUCTS & SERVICES</a></div>
+                <div class="navbar"><a href="about.html">ABOUT</a></div>
+                <div class="navbar"><a href="contact.html">CONTACT</a></div>
+            </nav>
+        </section>
+
+        <!--This is the section which holds media and information-->
+        <section id="mainsection">
+            <p>Wide Format Printing<br>
+                Banners<br>
+                Vinyl Stickers<br>
+                Business Plans<br>
+                Building Plans I Posters<br>
+                Vehicle Magnets<br><br>
+                
+                T-shirt Printing<br>
+                Custom Mug Printing<br>
+                Stickers<br>
+                Business Cards | Invitations | Flyers<br>
+                Certificates<br>
+                Typing | Laminating<br>
+                Binding | Stationery<br>
+                Edible Prints</p>
+        </section>
+
+        <!--This section is the Footer-->
+        <footer id="footer">
+
+            <div class="footertext">
+                <ul>
+                    <h2>Contact Us</h2>
+                    <li>Tel: +27 41 457 3990<br><br>
+                        Cell: +27 78 626 6863<br><br></li>
+                    <li>Email: <a href="mailto:dixonstationary@gmail.com"> dixonstationary@gmail.com<br><br></a></li>
+                    <li>Address: 114 Beetlestone Rd, Parkside<br>Port Elizabeth</li>
+                </ul>
+            </div>
+
+            <div class="footerimg">
+                <img src="./IMAGES/DIXONS.png">
+            </div>
+       
+        </footer>
+
+    </body>
+
+
+
+
+
+
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Classes and Objects</title>
+    </head>
+    <body>
+        <h1>Car Description</h1>
+
+        <!-- This is where the car description will go -->
+        <p id="car-description"></p> 
+
+
+        <!--JavaScript Section-->
+        <script>
+
+            // This is the class, the blueprint for all car to be created on this page
+            class Car {
+                //constructor for the objects blueprint
+                constructor(manufacturer, model, color) {
+                    // These are attributes the created objects will be defining
+                    this.color = color;
+                    this.model = model;
+                    this.manufacturer = manufacturer;
+                }
+                // This method will update the HTML element with the cars description
+                describe() {
+                    
+                    /*  Using the document.getElementById() to find the html element with the id="car-description"
+                        and place the values stored in car_1 in the <p> tag of which the description ="car-description"   */
+                    document.getElementById("car-description").innerText = `Manufacturer: ${this.manufacturer} Make: ${this.model} Color: ${this.color}`;
+                }
+            }
+
+            // Create the car object with specific manufacturer, model and color
+            let car_1 = new Car("Toyota", "Runx", "Silver");
+
+              // This will display the description on the webpage
+            car_1.describe();
+        </script>
+    </body>
+</html>
